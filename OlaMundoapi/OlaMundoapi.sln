@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OlaMundoapi", "OlaMundoapi.csproj", "{38D42F9C-0FBB-5AFB-5438-D21C3886052B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{38D42F9C-0FBB-5AFB-5438-D21C3886052B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38D42F9C-0FBB-5AFB-5438-D21C3886052B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38D42F9C-0FBB-5AFB-5438-D21C3886052B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38D42F9C-0FBB-5AFB-5438-D21C3886052B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F95FC6E5-AC1F-4253-87EB-B633D5597C3C}
+	EndGlobalSection
+EndGlobal
